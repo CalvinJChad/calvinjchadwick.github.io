@@ -40,3 +40,33 @@
             margin: 0;
             font-size: 1.5em;
         }
+
+/* Tags */
+
+ul.Tags {
+    list-style: none;
+    padding-left: 0;
+}
+
+    ul.Tags li {
+        display: inline-block;
+        margin-left: 1em;
+        padding-left: 0;
+        display: inline-block;
+        text-decoration: none;
+        cursor: pointer;
+        border: 0;
+        border-radius: 5px;
+        background: #d52349;
+        color: #fff !important;
+        font-weight: 700;
+        outline: 0;
+        font-size: 0.8em;
+        padding: 0.5em 1.4em 0.5em 1.4em;
+        text-align: center;
+        margin-bottom: 1.5em;
+    }
+
+        /*ul.Tags li:first-child {
+            margin-left: 0;
+        }*/
